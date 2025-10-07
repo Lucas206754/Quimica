@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Substâncias Orgânicas - Guia Educativo</title>
+    <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js"></script>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+ header {
+            background-color: #2c3e50;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            background-color: #34495e;
+            padding: 10px;
+            text-align: center;
+        }
+        nav button {
+            background: none;
+            border: 1px solid white;
+            color: white;
+            padding: 10px 20px;
+            margin: 0 5px;
+            cursor: pointer;
+            border-radius: 5px;
+        }
+nav button:hover {
+            background-color: #2c3e50;
+        }
+        section {
+            display: none;
+            padding: 20px;
+            margin: 20px;
+            background: white;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        section.active {
+            display: block;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        ul {
+            list-style-type: disc;
+            padding-left: 20px; }
+.formula {
+            text-align: center;
+            margin: 10px 0;
+        }
+        footer {
+            text-align: center;
+            padding: 10px;
+            background-color: #2c3e50;
+            color: white;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+        @media (max-width: 600px) {
+            section {
+                margin: 10px;
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Substâncias Orgânicas: Um Guia Educativo</h1>
+        <p>Aprenda sobre compostos orgânicos, exemplos e tipos de ligações químicas.</p>
+    </header>
+    <nav>
+        <button onclick="showSection('intro')">O Que São?</button>
+        <button onclick="showSection('exemplos')">Exemplos</button>
+        <button onclick="showSection('ligacoes')">Tipos de Ligações</button>
+    </nav>
+    <section id="intro">
+        <h2>O Que São Substâncias Orgânicas?</h2>
+        <p>Substâncias orgânicas são compostos químicos que contêm carbono (C) em sua estrutura molecular, geralmente associados a elementos como hidrogênio (H), oxigênio (O), nitrogênio (N), enxofre (S) e outros. Elas são chamadas de "orgânicas" porque historicamente foram descobertas em organismos vivos, como plantas e animais. No entanto, hoje sabemos que muitas podem ser sintetizadas em laboratório. A química orgânica estuda essas substâncias, que formam a base da vida (ex.: proteínas, carboidratos, lipídios e ácidos nucleicos). Elas se distinguem das substâncias inorgânicas, que geralmente não contêm carbono em cadeias ou anéis complexos (exceções: CO₂, carbonatos).</p>
+        <p>Exemplos comuns incluem hidrocarbonetos (como metano, CH₄), álcoois (como etanol, C₂H₅OH), ácidos carboxílicos (como ácido acético, CH₃COOH) e açúcares (como glicose, C₆H₁₂O₆).</p>
+    </section>
+ <section id="exemplos">
+        <h2>Exemplos de Substâncias Orgânicas</h2>
+        <p>Aqui vão alguns exemplos categorizados:</p>
+        <h3>1. Hidrocarbonetos (compostos só de C e H):</h3>
+        <ul>
+            <li><strong>Metano (CH₄)</strong>: Gás natural, usado como combustível. Fórmula: \( \ce{CH4} \)</li>
+            <li><strong>Etano (C₂H₆)</strong>: Componente do petróleo. Fórmula: \( \ce{C2H6} \)</li>
+            <li><strong>Benzeno (C₆H₆)</strong>: Líquido aromático usado em plásticos e solventes. Fórmula: \( \ce{C6H6} \)</li>
+        </ul>
+        <h3>2. Álcoois (contêm grupo -OH):</h3>
+        <ul>
+            <li><strong>Etanol (C₂H₅OH)</strong>: Álcool etílico, usado em bebidas e desinfetantes. Fórmula: \( \ce{C2H5OH} \)</li>
+            <li><strong>Methanol (CH₃OH)</strong>: Usado em combustíveis e síntese química. Fórmula: \( \ce{CH3OH} \)</li>
+        </ul>
+        <h3>3. Carboidratos (açúcares e amidos):</h3>
+        <ul>
+            <li><strong>Glicose (C₆H₁₂O₆)</strong>: Fonte de energia nas células. Fórmula: \( \ce{C6H12O6} \)</li>
+            <li><strong>Amido</strong>: Polímero de glicose, encontrado em alimentos como pão.</li>
+        </ul>
+ <h3>4. Proteínas e Aminoácidos:</h3>
+        <ul>
+            <li><strong>Glicina</strong>: Um aminoácido simples, bloco de construção de proteínas.</li>
+        </ul>
+        <h3>5. Lípidos (gorduras):</h3>
+        <ul>
+            <li><strong>Ácido oleico</strong>: Encontrado em óleos vegetais.</li>
+        </ul>
+        <p>Esses exemplos mostram a diversidade: das moléculas simples às complexas biomoléculas.</p>
+    </section>
+    <section id="ligacoes">
+        <h2>Quais Tipos de Ligações as Substâncias Orgânicas Podem Fazer?</h2>
+        <p>As substâncias orgânicas formam principalmente <strong>ligações covalentes</strong>, pois o carbono tem alta afinidade por formar ligações compartilhadas com outros átomos. Essas ligações ocorrem entre átomos de carbono, hidrogênio e heteroátomos (como O, N). Além das intramoleculares (dentro da molécula), há interações intermoleculares (entre moléculas). Vou explicar os principais tipos:</p>
+        <h3>1. Ligações Covalentes Simples (Ligações σ - Sigma)</h3>
+        <p><strong>Explicação</strong>: É uma ligação covalente onde dois átomos compartilham um par de elétrons, formando um ângulo específico (ex.: 109,5° em tetraedros de carbono). É a ligação mais comum em orgânicos, estável e direcional. O carbono forma 4 ligações simples (tetravalente).</p>
+        <p><strong>Exemplo</strong>: Em metano (CH₄), o C forma 4 ligações σ com H. Fórmula: C-H ou C-C simples, como em etano (CH₃-CH₃).</p>
+        <div class="formula">\[ \ce{CH4} \]</div>
+ </section>
+    <footer>
+        <p>&copy; 2023 - Site Educativo sobre Química Orgânica. Desenvolvido com HTML/CSS e MathJax.</p>
+    </footer>
+    <script>
+        function showSection(id) {
+            // Esconde todas as seções
+            const sections = document.querySelectorAll('section');
+            sections.forEach(sec => sec.classList.remove('active'));
+            // Mostra a selecionada
+            document.getElementById(id).classList.add('active');
+        }
+// Mostra a primeira seção por padrão
+        showSection('intro');
+    </script>
+</body>
+</html>
+
